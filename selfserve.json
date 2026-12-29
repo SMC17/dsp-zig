@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "project": "dsp-zig",
-  "visibility": "private",
+  "visibility": "public",
   "systems": [
     "Darwin",
     "Linux"
@@ -49,6 +49,6 @@
   "limitations": [
     "Finite small-signal numerical comparisons at absolute tolerance 1e-9; no stability, throughput or hardware claim.",
     "Gate types are empty placeholders, not a connected formal proof system.",
-    "Private package; automated release requires the configured acceptance gates and an intentional tag."
+    "Public package; automated release requires the configured acceptance gates and an intentional tag."
   ]
 }
